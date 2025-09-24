@@ -1,3 +1,4 @@
+
 import express, { Request, Response } from "express";
 
 require("dotenv").config();
@@ -6,7 +7,9 @@ const app = express();
 
 app.use(cors());
 
-const PORT = process.env.PORT || 8000;
+const PORT = process.env.PORT || 8000; 
+
+console.log(3+3);
 
 app.use(express.json());
 app.listen(PORT, () => {
